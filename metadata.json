@@ -1,0 +1,13 @@
+{
+  "name": "IdeaForge Video Studio",
+  "description": "An all-in-one AI-powered video studio that turns simple ideas into polished, full-length videos. Handles script writing, scene breakdown, visual clip generation, voiceover, and professional editing.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Video Generation",
+    "Multimodal Inputs",
+    "Automated Scriptwriting",
+    "Intelligent Storyboarding"
+  ]
+}
